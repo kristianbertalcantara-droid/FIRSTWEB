@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #1f4d2e;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 70%;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Hover underline effect */
+nav a::after {
+  content: '';
+  width: 0;
+  height: 2px;
+  background: #00ff99;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 90vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)),
+    url('bgr.png') no-repeat center/cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #2ecc71;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #27ae60;
+}
+
+/* CONTENT */
+.content {
+  padding: 50px;
+  text-align: center;
+}
+
+.content h2 {
+  color: #1f4d2e;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(to right, #1f4d2e, #14532d);
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+footer div {
+  margin: 15px;
+}
+
+footer h3 {
+  border-bottom: 2px solid #2ecc71;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* PRESIDENTS */
+.presidents {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pres-card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  max-width: 200px;
+}
+
+.pres-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+
+
+  img src{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  footer{
+    text-align: center;
+  }
+body {
+    margin: 0;
+    font-family: Arial;
+}
+/* TOGGLE BUTTON */
+.toggle-btn {
+  position: fixed;
+  top: 120px; /* adjust if needed */
+  left: 100px;
+  font-size: 20px;
+  background: hidden;
+  color: hidden;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  left: -200px; /* hidden by default */
+  top: 20px;
+  width: 200px;
+  height: 100%;
+  background-color: #2c3e50;
+  padding-top: 20px;
+  transition: 0.3s;
+}
+
+.sidebar.active {
+  left: 0; /* lalabas */
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background-color: #34495e;
+}
+
+/* PARA DI MATAGO CONTENT KAPAG OPEN */
+body.active {
+  margin-left: 200px;
+  transition: 0.3s;
+}
